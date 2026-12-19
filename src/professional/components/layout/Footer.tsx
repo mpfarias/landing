@@ -39,19 +39,6 @@ export function Footer() {
             <a href="#contato" className="text-[14px] text-muted hover:text-ink">
               Contato
             </a>
-            {links.negociosComIaUrl ? (
-              <a
-                href={links.negociosComIaUrl}
-                className="text-[14px] text-muted hover:text-ink"
-                {...(links.negociosComIaUrl.startsWith("http")
-                  ? { target: "_blank", rel: "noopener noreferrer" }
-                  : undefined)}
-              >
-                {links.negociosComIaUrl.startsWith("http")
-                  ? "Pequenos Negócios com IA ↗"
-                  : "Pequenos Negócios com IA"}
-              </a>
-            ) : null}
           </nav>
           {social.length ? (
             <div className="flex flex-wrap gap-x-5 gap-y-2">
