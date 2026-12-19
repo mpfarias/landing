@@ -37,9 +37,10 @@ export function ProfessionalHome({ locale }: { locale: ProfessionalLocale }) {
               <h1 className="font-display mt-5 max-w-3xl text-[clamp(1.9rem,4.2vw,3rem)] leading-[1.12] font-semibold tracking-[-0.03em] text-ink">{t.headline}</h1>
               <p className="mt-5 max-w-xl text-[16px] leading-relaxed text-muted">{t.intro}</p>
               <p className="mt-3 max-w-xl text-[15px] leading-relaxed text-muted">{t.context}</p>
-              <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+              <div className="mt-8 flex flex-col flex-wrap gap-3 sm:flex-row">
                 <Button href="#portfolio">{t.portfolioCta}</Button>
                 <Button href="#contato" variant="secondary">{t.contactCta}</Button>
+                <a href={locale === "en" ? "/resumes/Marcelo_Farias_Resume_EN_2026.pdf" : "/resumes/Marcelo_Farias_Curriculo_PT_2026.pdf"} download className="inline-flex min-h-12 items-center justify-center rounded-xl border border-line px-6 text-[13px] font-semibold tracking-[0.08em] uppercase text-ink transition-colors hover:border-accent/70 hover:text-accent">{locale === "en" ? "Download résumé (PDF)" : "Baixar currículo (PDF)"}</a>
               </div>
             </div>
             <div className="mx-auto w-full max-w-[390px] overflow-hidden rounded-2xl border border-line bg-surface shadow-xl">
