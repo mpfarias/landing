@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Marcelo Farias — Applied AI & Software Development";
+export const alt = "Marcelo Farias — Technical Lead | Applied AI";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -27,7 +27,7 @@ export default function OpenGraphImage() {
             color: "#38C7C7",
           }}
         >
-          Applied AI & Software Development
+          Technical Lead | Applied AI
         </div>
         <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
           <div

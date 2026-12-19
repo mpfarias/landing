@@ -4,18 +4,18 @@ const pair = (en: string, pt: string): Pair => ({ en, "pt-br": pt });
 
 export const copy = {
   en: {
-    tagline: "Applied AI & Software Development",
+    tagline: "Technical Lead | Applied AI",
     nav: ["About", "Skills", "Portfolio", "Experience", "Contact"],
     skip: "Skip to content", switcher: "Language", contact: "Get in touch",
     eyebrow: "Applied AI · LLM Integration · Automation",
     headline: "I build software that solves real-world problems.",
-    intro: "I'm Marcelo Farias, a software developer in Brasília, Brazil, focused on applied artificial intelligence, full-stack development and workflow automation.",
+    intro: "I'm Marcelo Farias, a hands-on technical lead and full-stack developer in Brasília, Brazil, focused on applied AI, LLM integration and workflow automation.",
     context: "I combine a degree in Information Systems with operational experience in public safety and hands-on software development since 2024.",
     portfolioCta: "Explore my work", contactCta: "Contact me",
     imageAlt: "Professional portrait of Marcelo Farias",
     about: "About", aboutTitle: "Technology with a practical purpose",
     aboutText: [
-      "My work starts with understanding a problem, translating operational requirements into software, and building tools that can be used in real environments.",
+      "Since 2024, I have coordinated software development activities at COPOM, defining architecture, selecting technologies, evaluating requirements and aligning priorities with institutional leadership. I combine hands-on implementation with technical coordination. Technical Lead describes my functional responsibilities, not a formal military rank or management appointment.",
       "I have contributed to AI-assisted emergency communications and independently developed an integrated management platform. I also build public REST APIs and automation solutions.",
       "I'm interested in remote opportunities in applied AI, LLM integration, automation, backend and full-stack development, working with international teams.",
     ],
@@ -29,22 +29,22 @@ export const copy = {
     experienceIntro: "My public safety career and my technical software experience are distinct but complementary.",
     contactTitle: "Let's talk", contactText: "Open to remote software development, AI integration and workflow automation opportunities. Based in Brasília, Brazil.",
     email: "Email me", footer: "All rights reserved.",
-    metaTitle: "Marcelo Farias | Applied AI & Software Developer",
-    metaDescription: "Portfolio of Marcelo Farias, software developer in Brasília focused on applied AI, LLM integration, workflow automation and full-stack development.",
+    metaTitle: "Marcelo Farias | Technical Lead & Applied AI",
+    metaDescription: "Portfolio of Marcelo Farias, technical lead and full-stack developer in Brasília focused on applied AI, LLM integration and workflow automation.",
   },
   "pt-br": {
-    tagline: "IA aplicada e desenvolvimento de software",
+    tagline: "Líder técnico | IA aplicada",
     nav: ["Sobre", "Competências", "Portfólio", "Experiência", "Contato"],
     skip: "Ir para o conteúdo", switcher: "Idioma", contact: "Fale comigo",
     eyebrow: "IA aplicada · Integração de LLMs · Automação",
     headline: "Desenvolvo software para resolver problemas reais.",
-    intro: "Sou Marcelo Farias, desenvolvedor de software em Brasília, com foco em inteligência artificial aplicada, desenvolvimento full-stack e automação de processos.",
+    intro: "Sou Marcelo Farias, líder técnico e desenvolvedor full-stack em Brasília, com foco em IA aplicada, integração de LLMs e automação de processos.",
     context: "Combino formação em Sistemas de Informação, experiência operacional em segurança pública e atuação prática em desenvolvimento de software desde 2024.",
     portfolioCta: "Conheça meus projetos", contactCta: "Entre em contato",
     imageAlt: "Retrato profissional de Marcelo Farias",
     about: "Sobre", aboutTitle: "Tecnologia com propósito prático",
     aboutText: [
-      "Meu trabalho começa pela compreensão do problema, pela tradução dos requisitos operacionais em software e pela construção de ferramentas utilizáveis em ambientes reais.",
+      "Desde 2024, coordeno atividades de desenvolvimento no COPOM, definindo arquitetura, selecionando tecnologias, avaliando requisitos e alinhando prioridades com o comando. Combino implementação prática com coordenação técnica. Líder técnico descreve a função exercida, não uma patente militar ou um cargo formal de chefia.",
       "Contribuí para soluções de atendimento emergencial com IA e desenvolvi individualmente uma plataforma integrada de gestão. Também desenvolvo APIs REST públicas e soluções de automação.",
       "Tenho interesse em oportunidades remotas de IA aplicada, integração de LLMs, automação, backend e desenvolvimento full-stack, junto a equipes internacionais.",
     ],
@@ -58,8 +58,8 @@ export const copy = {
     experienceIntro: "Minha carreira em segurança pública e minha experiência técnica em software são distintas, mas complementares.",
     contactTitle: "Vamos conversar?", contactText: "Aberto a oportunidades remotas em desenvolvimento de software, integração de IA e automação de processos. Brasília, Brasil.",
     email: "Enviar e-mail", footer: "Todos os direitos reservados.",
-    metaTitle: "Marcelo Farias | IA Aplicada e Desenvolvimento de Software",
-    metaDescription: "Portfólio de Marcelo Farias, desenvolvedor de software em Brasília com foco em IA aplicada, integração de LLMs, automação e desenvolvimento full-stack.",
+    metaTitle: "Marcelo Farias | Liderança Técnica e IA Aplicada",
+    metaDescription: "Portfólio de Marcelo Farias, líder técnico e desenvolvedor full-stack em Brasília com foco em IA aplicada, integração de LLMs e automação.",
   },
 } as const;
 
@@ -75,7 +75,7 @@ export const skills = [
 export const experience = [
   { date: "2009", title: pair("Bachelor’s in Information Systems", "Bacharel em Sistemas de Informação"), description: pair("União Educacional de Brasília (UNEB).", "União Educacional de Brasília (UNEB).") },
   { date: pair("2010–present", "2010–atual"), title: pair("Military Police Sergeant", "Sargento da Polícia Militar"), description: pair("Public safety and operational experience at the Military Police of the Federal District.", "Experiência em segurança pública e operações na Polícia Militar do Distrito Federal.") },
-  { date: pair("2024–present", "2024–atual"), title: pair("Software Developer | Applied AI & Automation", "Desenvolvedor de software | IA aplicada e automação"), description: pair("Software development, applied AI and systems integration in public safety. Co-created HEFESTO and contributed to NEXUS.", "Desenvolvimento de software, IA aplicada e integração de sistemas na segurança pública. Coautor do HEFESTO e colaborador no NEXUS.") },
+  { date: pair("2024–present", "2024–atual"), title: pair("Technical Lead | Applied AI & Software Development", "Líder técnico | IA aplicada e desenvolvimento de software"), description: pair("Functional role at COPOM: technical coordination, software architecture, development priorities, hands-on implementation and systems integration.", "Função exercida no COPOM: coordenação técnica, arquitetura, prioridades de desenvolvimento, implementação e integração de sistemas.") },
   { date: pair("2025–present", "2025–atual"), title: pair("Creator & Full-Stack Developer — ORION", "Criador e desenvolvedor full-stack — ÓRION"), description: pair("Independently designed and developed a modular administrative and operational management platform.", "Concepção e desenvolvimento individual de uma plataforma modular de gestão administrativa e operacional.") },
 ];
 
