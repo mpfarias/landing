@@ -1,8 +1,15 @@
 # Marcelo Farias — Professional Portfolio
 
-Personal website and portfolio focused on software development, applied AI, workflow automation, systems integration, and public safety technology.
+Personal website and bilingual portfolio focused on applied AI, workflow automation, full-stack development, systems integration, and public safety technology.
 
 **Website:** https://www.marcelofarias.dev.br
+
+## Languages
+
+- English (default): /
+- Português (Brasil): /pt-br
+
+The pages share content and components under `src/professional`. They support independent language metadata, canonical URLs and language alternates.
 
 ## Technology stack
 
@@ -14,7 +21,7 @@ Personal website and portfolio focused on software development, applied AI, work
 ## Local development
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
@@ -30,9 +37,7 @@ npm run build
 
 ## Portfolio content
 
-Portfolio entries are defined in `src/professional/data/portfolio.ts`. Project cover images can be stored in `public/projects/<slug>/cover.webp` and referenced through `coverImage`.
-
-The former ebook storefront is retired. Its legacy source is retained for now; public links and legacy language routes are redirected to the professional homepage. The repository is not being deleted.
+Localized content and projects are maintained in `src/professional/data/localized.ts`. The former ebook storefront routes have been retired. Historical source and assets remain available in Git history or unused modules, but are not presented in the active portfolio.
 
 ## Author
 

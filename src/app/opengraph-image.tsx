@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Marcelo Pires de Farias — Tecnologia aplicada a problemas reais";
+export const alt = "Marcelo Farias — Applied AI & Software Development";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -27,7 +27,7 @@ export default function OpenGraphImage() {
             color: "#38C7C7",
           }}
         >
-          Tecnologia aplicada a problemas reais
+          Applied AI & Software Development
         </div>
         <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
           <div
@@ -41,7 +41,7 @@ export default function OpenGraphImage() {
             Marcelo Pires de Farias
           </div>
           <div style={{ fontSize: 26, color: "#9DABBA", maxWidth: 760 }}>
-            Sistemas, APIs e soluções digitais
+            LLM integration · Automation · Full-stack development
           </div>
         </div>
       </div>

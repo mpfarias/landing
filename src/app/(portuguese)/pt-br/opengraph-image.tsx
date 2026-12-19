@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Pequenos Negócios com IA | Série prática para pequenos negócios";
+export const alt = "Marcelo Farias — IA aplicada e desenvolvimento de software";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -14,8 +14,8 @@ export default function OpenGraphImage() {
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
-          background: "#050B11",
-          color: "#F5F5F2",
+          background: "#07111F",
+          color: "#F5F8FC",
           padding: "72px",
         }}
       >
@@ -24,25 +24,24 @@ export default function OpenGraphImage() {
             fontSize: 20,
             letterSpacing: "0.22em",
             textTransform: "uppercase",
-            color: "#F5B52E",
+            color: "#38C7C7",
           }}
         >
-          Série prática para pequenos negócios
+          IA aplicada e desenvolvimento de software
         </div>
         <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
           <div
             style={{
-              fontSize: 56,
-              lineHeight: 0.95,
+              fontSize: 52,
+              lineHeight: 1.05,
               letterSpacing: "-0.03em",
-              textTransform: "uppercase",
               maxWidth: 980,
             }}
           >
-            Usar. Transformar. Gerenciar. Criar.
+            Marcelo Pires de Farias
           </div>
-          <div style={{ fontSize: 26, color: "#AEB7C0", maxWidth: 760 }}>
-            Pequenos Negócios com IA
+          <div style={{ fontSize: 26, color: "#9DABBA", maxWidth: 760 }}>
+            Integração de LLMs · Automação · Full-stack
           </div>
         </div>
       </div>
