@@ -15,7 +15,7 @@ export const site = {
     "Marcelo Pires de Farias — Tecnologia aplicada a problemas reais",
   openGraphDescription:
     "Conheça projetos, sistemas, APIs e trabalhos desenvolvidos por Marcelo Pires de Farias.",
-  url: env("NEXT_PUBLIC_SITE_URL") ?? "http://localhost:3000",
+  url: env("NEXT_PUBLIC_SITE_URL") ?? "https://www.marcelofarias.dev.br",
   nav: [
     { href: "#sobre", label: "Sobre" },
     { href: "#competencias", label: "Competências" },
@@ -33,7 +33,7 @@ export const links = {
   whatsappUrl: whatsapp
     ? `https://wa.me/${whatsapp.replace(/\D/g, "")}`
     : null,
-  linkedin: env("NEXT_PUBLIC_LINKEDIN_URL"),
+  linkedin: "https://www.linkedin.com/in/mpfarias/",
   github: env("NEXT_PUBLIC_GITHUB_URL") ?? "https://github.com/mpfarias",
   negociosComIaUrl: env("NEXT_PUBLIC_NEGOCIOS_COM_IA_URL") ?? "/pt-br",
 };

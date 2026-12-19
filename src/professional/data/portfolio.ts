@@ -1,11 +1,9 @@
-import { links } from "@/professional/data/site";
 import type { PortfolioCategory, PortfolioFilterId, PortfolioItem } from "@/professional/data/types";
 
 export const portfolioFilters: Array<{ id: PortfolioFilterId; label: string }> = [
   { id: "featured", label: "Destaques" },
   { id: "system", label: "Sistemas" },
   { id: "api", label: "APIs" },
-  { id: "ebook", label: "Ebooks" },
 ];
 
 export const categoryLabels: Record<PortfolioCategory, string> = {
@@ -148,56 +146,5 @@ export const portfolioItems: PortfolioItem[] = [
     coverImage: null,
     technologies: ["Node.js", "Express", "Dados ANEEL"],
     url: null,
-  },
-  {
-    id: "pequenos-negocios-com-ia",
-    slug: "pequenos-negocios-com-ia",
-    title: "Pequenos Negócios com IA",
-    subtitle: "Série de ebooks",
-    category: "ebook",
-    description:
-      "Projeto editorial dedicado à aplicação prática da Inteligência Artificial em pequenos negócios, estruturado como uma série progressiva de ebooks.",
-    summary: "A série acompanha uma evolução prática: USAR → TRANSFORMAR → GERENCIAR → CRIAR",
-    covers: [
-      "/books/pt-br/pequenos-negocios-com-ia-pt-br.jpg",
-      "/books/pt-br/transforme-seu-pequeno-negocio-com-ia-pt-br.jpg",
-      "/books/pt-br/gerencie-seu-pequeno-negocio-com-ia-pt-br.jpg",
-      "/books/pt-br/crie-seu-pequeno-negocio-com-ia-pt-br.jpg",
-    ],
-    coverTitles: [
-      "Pequenos Negócios com IA",
-      "Transforme seu Pequeno Negócio com IA",
-      "Gerencie seu Pequeno Negócio com IA",
-      "Crie seu Pequeno Negócio com IA",
-    ],
-    technologies: ["Inteligência Artificial", "Empreendedorismo", "Ebooks"],
-    url: links.negociosComIaUrl,
-    urlLabel: "Conhecer a série",
-    external: Boolean(links.negociosComIaUrl?.startsWith("http")),
-  },
-  {
-    id: "desenvolvendo-sistemas-com-ia",
-    slug: "desenvolvendo-sistemas-com-ia",
-    title: "Desenvolvendo Sistemas com IA",
-    subtitle: "Série de ebooks",
-    category: "ebook",
-    description:
-      "Projeto editorial sobre o uso de Inteligência Artificial no desenvolvimento de sistemas.",
-    covers: [
-      "/portfolio/desenvolvendo-sistemas-com-ia/livro-1.png",
-      "/portfolio/desenvolvendo-sistemas-com-ia/livro-2.png",
-      "/portfolio/desenvolvendo-sistemas-com-ia/livro-3.png",
-      "/portfolio/desenvolvendo-sistemas-com-ia/livro-4.png",
-    ],
-    coverTitles: [
-      "Desenvolvendo Landing Page com IA",
-      "Desenvolvendo E-commerce com IA",
-      "Desenvolvendo Sistema de Comércio com IA",
-      "Desenvolvendo Sistemas de Pagamentos com IA",
-    ],
-    coverImage: null,
-    technologies: ["Inteligência Artificial", "Desenvolvimento", "Ebooks"],
-    url: null,
-    comingSoon: true,
   },
 ];
